@@ -396,7 +396,7 @@ Static_Func = function(x,y,z,a,b,d,j, m, f, e = NULL, HrB, HrS, u = NULL) {
       Stress_matrix[i, 4] = mean(PulledData3$FilteredLMCAv)
       
       #Mean MAP
-      Stress_matrix[i, 5] = mean(PulledData$FilteredMAP)
+      Stress_matrix[i, 5] = mean(PulledData3$FilteredMAP)
       
         #Mean CPP
       Stress_matrix[i, 9] = mean(CPP3)

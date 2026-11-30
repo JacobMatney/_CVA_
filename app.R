@@ -75,8 +75,8 @@ ui = page_sidebar(
                         choices = list("0.7355" = 1, "0.78" = 2), selected = 1)|>
              tooltip("Select which height correction factor you wish to use", options = list(container = "body"))),
 
-           conditionalPanel(condition = "input.HtCorrect > 0",  checkboxInput("useCPP", label = HTML("Use MAP<sub>brain</sub> for Calculations", value = TRUE))|>
-             tooltip(HTML("Select if you want to use MAP<sub>brain</sub> for CrCP and RAP estimation", options = list(container = "body")))),
+           conditionalPanel(condition = "input.HtCorrect > 0",  checkboxInput("useCPP", label = HTML("Use MAP<sub>B</sub> for Calculations", value = TRUE))|>
+             tooltip(HTML("Select if you want to use MAP<sub>B</sub> for CrCP and RAP estimation)", options = list(container = "body"))),
            
            numericInput("Base_Av_Interval", label = "Baseline Steady State (s)", value = 20) |>
              tooltip("Select the number of seconds from the end of baseline to average for steady state values"),
@@ -147,7 +147,7 @@ ui = page_sidebar(
                nav_panel("RAP",
                          card(full_screen = T, 
                               plotlyOutput("Base_RAP_Plot"))),
-               nav_panel("CPP",
+               nav_panel(HTML("MAP<sub>B</sub>"),
                          card(full_screen = T, 
                               plotlyOutput("Base_CPP_Plot"))),
                nav_panel("CVCi",
@@ -159,7 +159,7 @@ ui = page_sidebar(
                nav_panel("MAP", 
                          card(full_screen = T,
                               plotlyOutput("Base_MAP_Plot"))), 
-               nav_panel("PETCO2", 
+               nav_panel(HTML("PET<sub>CO2</sub>"), 
                          card(full_screen = T,
                               plotlyOutput("Base_PETCO2_Plot")))),
              p("*grey represents averaging window")),
@@ -177,7 +177,7 @@ ui = page_sidebar(
                nav_panel("RAP",
                          card(full_screen = T, 
                               plotlyOutput("Stim_RAP_Plot"))),
-               nav_panel("CPP",
+               nav_panel(HTML("MAP<sub>B</sub>"),
                          card(full_screen = T, 
                               plotlyOutput("Stim_CPP_Plot"))),
                nav_panel("CVCi",

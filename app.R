@@ -393,14 +393,17 @@ server = function(input, output, session) {
   
   output$BaselineDF = renderDataTable({
     req(Work2BDone)
-    Work2BDone()$Abs_Baseline_Values
-  }) 
-  
+   df =  Work2BDone()$Abs_Baseline_Values
+    colnames(df) = c("CrCP", "RAP", "CVCi", "MAP", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check", "Time")
+    df
+  }, sanitize.text.function = function(x) x) 
   
   output$StimDF = renderDataTable({
     req(Work2BDone)
-    Work2BDone()$Abs_Stress_Values
-  }) 
+     df =  Work2BDone()$Abs_Stress_Values
+    colnames(df) = c("CrCP", "RAP", "CVCi", "MAP", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check", "Time")
+    df
+  }, sanitize.text.function = function(x) x) 
   
   output$Stim_Check = renderPlotly({
     req(Work2BDone)

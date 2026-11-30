@@ -499,7 +499,6 @@ server = function(input, output, session) {
     colnames(df) = c("V<sub>CrCP</sub>", "V<sub>RAP</sub>", "V<sub>MAP</sub>", "Δ% CBFv", "Check")
     df
   }, sanitize.text.function = function(x) x) 
-  }) 
   
   output$Base_CPP_Plot = renderPlotly({
     req(Work2BDone)

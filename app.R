@@ -386,8 +386,10 @@ server = function(input, output, session) {
   
   output$Abs_Stim = renderTable({
     req(Work2BDone)
-    Work2BDone()$Abs_Stim
-  }) 
+    df =  Work2BDone()$Abs_Stim
+    colnames(df) = c("CrCP", "RAP", "CVCi", "MAP", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check")
+    df
+  }, sanitize.text.function = function(x) x) 
   
   output$BaselineDF = renderDataTable({
     req(Work2BDone)

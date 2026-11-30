@@ -189,7 +189,7 @@ ui = page_sidebar(
                nav_panel("MAP", 
                          card(full_screen = T,
                               plotlyOutput("Stim_MAP_Plot"))), 
-               nav_panel("PETCO2", 
+               nav_panel(HTML("PET<sub>CO2</sub>"), 
                          card(full_screen = T,
                               plotlyOutput("Stim_PETCO2_Plot"))))),
 
@@ -244,21 +244,21 @@ ui = page_sidebar(
                                      textOutput("AUC_CrCP")),
                      card(
                        full_screen = TRUE,
-                       card_header("V CrCP"),
+                       card_header(HTML("V<sub>CrCP</sub>")),
                        card_body(plotlyOutput("Sub_CrCP_plot"))
                      )),
               column(width = 3, card(card_header("AUC RAP (Δ%∙s)"), 
                                      textOutput("AUC_RAP")),
                      card(
                        full_screen = TRUE,
-                       card_header("V RAP"),
+                       card_header(HTML("V<sub>RAP</sub>")),
                        card_body(plotlyOutput("Sub_RAP_Plot"))
                      )),
               column(width = 3, card(card_header("AUC MAP (Δ%∙s)"), 
                                      textOutput("AUC_MAP")),
                      card(
                        full_screen = TRUE,
-                       card_header("V MAP"),
+                       card_header(HTML("V<sub>MAP</sub>")),
                        card_body(plotlyOutput("Sub_MAP_Plot"))
                      )),
               

@@ -382,7 +382,7 @@ server = function(input, output, session) {
     df =  Work2BDone()$Abs_Baseline
     colnames(df) = c("CrCP", "RAP", "CVCi", "MAP", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check")
     df
-  }) 
+  }, sanitize.text.function = function(x) x) 
   
   output$Abs_Stim = renderTable({
     req(Work2BDone)

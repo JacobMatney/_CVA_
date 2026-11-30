@@ -236,7 +236,7 @@ Static_Func = function(x,y,z,a,b,d,j, m, f, e = NULL, HrB, HrS, u = NULL) {
       Base_matrix[i, 4] = mean(PulledData$FilteredLMCAv)
       
       #Mean MAP
-      Base_matrix[i, 5] = Mean_MAP
+      Base_matrix[i, 5] = mean(PulledData$FilteredMAP)
       
       
       #CPI Calculation
@@ -396,7 +396,7 @@ Static_Func = function(x,y,z,a,b,d,j, m, f, e = NULL, HrB, HrS, u = NULL) {
       Stress_matrix[i, 4] = mean(PulledData3$FilteredLMCAv)
       
       #Mean MAP
-      Stress_matrix[i, 5] = Mean_MAP
+      Stress_matrix[i, 5] = mean(PulledData$FilteredMAP)
       
         #Mean CPP
       Stress_matrix[i, 9] = mean(CPP3)

@@ -401,7 +401,7 @@ server = function(input, output, session) {
   output$StimDF = renderDataTable({
     req(Work2BDone)
      df =  Work2BDone()$Abs_Stress_Values
-    colnames(df) = c("CrCP", "RAP", "CVCi", "MAP", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check", "Time")
+    colnames(df) = c("CrCP", "RAP", "CVCi", "MAP", HTML("MAP<sub>B</sub>"), "CPI", HTML("PET<sub>CO2</sub>"), "CBFv", "Check", "Time")
     df
   }) 
   

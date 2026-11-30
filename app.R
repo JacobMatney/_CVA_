@@ -75,8 +75,8 @@ ui = page_sidebar(
                         choices = list("0.7355" = 1, "0.78" = 2), selected = 1)|>
              tooltip("Select which height correction factor you wish to use", options = list(container = "body"))),
 
-           conditionalPanel(condition = "input.HtCorrect > 0",  checkboxInput("useCPP", label = HTML("Use MAP<sub>B</sub> for Calculations", value = TRUE))|>
-             tooltip(HTML("Select if you want to use MAP<sub>B</sub> for CrCP and RAP estimation)", options = list(container = "body"))),
+           conditionalPanel(condition = "input.HtCorrect > 0",  checkboxInput("useCPP", label = HTML("Use MAP<sub>B</sub> for Calculations"), value = TRUE))|>
+             tooltip(HTML("Select if you want to use MAP<sub>B</sub> for CrCP and RAP estimation"), options = list(container = "body"))),
            
            numericInput("Base_Av_Interval", label = "Baseline Steady State (s)", value = 20) |>
              tooltip("Select the number of seconds from the end of baseline to average for steady state values"),

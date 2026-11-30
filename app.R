@@ -233,28 +233,28 @@ ui = page_sidebar(
             fluidRow(
               column(width = 12, uiOutput("SubComp_Results")),
               card(full_screen = T, plotlyOutput("Data")),
-              column(width = 3,card(card_header("AUC CBFv (Δ%∙s)"), 
+              column(width = 3,card(card_header(HTML("AUC<sub>CBFv</sub> (Δ%∙s)")), 
                                     textOutput("AUC_MCAv")),
                      card(
                        full_screen = TRUE,
                        card_header("Δ% CBFv"),
                        card_body(plotlyOutput("Sub_MCAv_Plot"))
                      )),
-              column(width = 3, card(card_header("AUC CrCP (Δ%∙s)"), 
+              column(width = 3, card(card_header("HTML("AUC<sub>CrCP</sub> (Δ%∙s)")), 
                                      textOutput("AUC_CrCP")),
                      card(
                        full_screen = TRUE,
                        card_header(HTML("V<sub>CrCP</sub>")),
                        card_body(plotlyOutput("Sub_CrCP_plot"))
                      )),
-              column(width = 3, card(card_header("AUC RAP (Δ%∙s)"), 
+              column(width = 3, card(card_header("HTML("AUC<sub>RAP</sub> (Δ%∙s)")), 
                                      textOutput("AUC_RAP")),
                      card(
                        full_screen = TRUE,
                        card_header(HTML("V<sub>RAP</sub>")),
                        card_body(plotlyOutput("Sub_RAP_Plot"))
                      )),
-              column(width = 3, card(card_header("AUC MAP (Δ%∙s)"), 
+              column(width = 3, card(card_header(HTML("AUC<sub>MAP</sub> (Δ%∙s)")), 
                                      textOutput("AUC_MAP")),
                      card(
                        full_screen = TRUE,

@@ -495,7 +495,10 @@ server = function(input, output, session) {
   
   output$SubCompAverage = renderTable({
     req(Work2BDone)
-    Work2BDone()$SubCompAve
+     df =  Work2BDone()$SubCompAve
+    colnames(df) = c("V<sub>CrCP</sub>", "V<sub>RAP</sub>", "V<sub>MAP</sub>", "Δ% CBFv", "Check")
+    df
+  }, sanitize.text.function = function(x) x) 
   }) 
   
   output$Base_CPP_Plot = renderPlotly({

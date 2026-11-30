@@ -380,7 +380,7 @@ server = function(input, output, session) {
   output$Abs_Baseline = renderTable({
     req(Work2BDone)
 
-    colnames(Work2BDone()$Abs_Baseline) = c("CrCP", "RAP", "CVCi", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check")
+    colnames(Work2BDone()$Abs_Baseline) = c("CrCP", "RAP", "CVCi", "MAP", "MAP<sub>B</sub>", "CPI", "PET<sub>CO2</sub>", "CBFv", "Check")
     Work2BDone()$Abs_Baseline
   }) 
   

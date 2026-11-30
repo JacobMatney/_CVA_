@@ -733,7 +733,7 @@ Static_Func = function(x,y,z,a,b,d,j, m, f, e = NULL, HrB, HrS, u = NULL) {
     Base_CPP_Plot = ggplot(BaseResampled, aes(x = Time, y = CPP))+
       geom_rect(xmin = (max(BaseResampled$Time) - z), xmax = max(BaseResampled$Time), ymin= min(BaseResampled$CPP), ymax = max(BaseResampled$CPP), fill = "grey90") +  
       geom_line(color = "orchid")+ 
-      labs(y = "CPP (mmHg)", x = "Time (s)")+
+      labs(y = "MAPb (mmHg)", x = "Time (s)")+
       theme(axis.title = element_text(face = "bold"), 
             panel.background = element_blank(), 
             axis.line = element_line(color = "black"),
@@ -800,7 +800,7 @@ Static_Func = function(x,y,z,a,b,d,j, m, f, e = NULL, HrB, HrS, u = NULL) {
     Stim_CPP_Plot = ggplot(StressResampled, aes(x = Time, y = CPP))+
     geom_rect(xmin = (max(StressResampled$Time) - a), xmax = max(StressResampled$Time), ymin= min(StressResampled$CPP), ymax = max(StressResampled$CPP), fill = "grey90") +  
       geom_line(color = "orchid")+ 
-      labs(y = "CPP (mmHg)", x = "Time (s)")+
+      labs(y = "MAPb (mmHg)", x = "Time (s)")+
       theme(axis.title = element_text(face = "bold"), 
             panel.background = element_blank(), 
             axis.line = element_line(color = "black"),
@@ -825,11 +825,11 @@ Static_Func = function(x,y,z,a,b,d,j, m, f, e = NULL, HrB, HrS, u = NULL) {
     # -----------------------------------------------------------------------------#
     # Update Naming For all outputs                                                #
     # -----------------------------------------------------------------------------#
-colnames(BaseResampled) = c("CrCP", "RAP", "CVCi", "MAP", "CPP", "CPI", "PETCO2", "CBFv", "Check", "Time")
-colnames(StressResampled) = c("CrCP", "RAP", "CVCi", "MAP", "CPP", "CPI", "PETCO2", "CBFv", "Check", "Time")
+colnames(BaseResampled) = c("CrCP", "RAP", "CVCi", "MAP", "MAPb", "CPI", "PETCO2", "CBFv", "Check", "Time")
+colnames(StressResampled) = c("CrCP", "RAP", "CVCi", "MAP", "MAPb", "CPI", "PETCO2", "CBFv", "Check", "Time")
 
-colnames(Baseline_Ave) = c("CrCP", "RAP", "CVCi", "MAP", "CPP", "CPI", "PETCO2", "CBFv", "Check")
-colnames(Stress_Ave) = c("CrCP", "RAP", "CVCi", "MAP", "CPP", "CPI", "PETCO2", "CBFv", "Check")
+colnames(Baseline_Ave) = c("CrCP", "RAP", "CVCi", "MAP", "MAPb", "CPI", "PETCO2", "CBFv", "Check")
+colnames(Stress_Ave) = c("CrCP", "RAP", "CVCi", "MAP", "MAPb", "CPI", "PETCO2", "CBFv", "Check")
 
 colnames(SubComponent) = c("V CrCP", "V RAP", "V MAP","Δ% CBFv", "Check")
     
